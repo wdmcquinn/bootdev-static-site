@@ -3,9 +3,9 @@ from htmlnode import *
 
 class TextType(Enum):
     TEXT = "text"
-    BOLD = "**"
-    ITALIC = "_"
-    CODE = "`"
+    BOLD = "bold"
+    ITALIC = "italic"
+    CODE = "code"
     LINK = "link"
     IMAGE = "image"
 
